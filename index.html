@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kronos Raider</title>
+<meta name="description" content="Kronos Raider — a space shooter based on the novel “Lord of Eironis”. Raid caravans, upgrade your fleet, 1000 levels.">
+<link rel="icon" href="icon.png">
+<style>
+@font-face{font-family:"Russo One";src:url(russo.ttf);font-display:swap}
+@font-face{font-family:"Exo 2";src:url(exo2.ttf);font-weight:100 900;font-display:swap}
+:root{--bg:#05070f;--panel:#0b1020;--line:#1d2a44;--text:#e8ecf6;--dim:#8a93ad;--cyan:#4fe3ff;--orange:#f2a14a;--pink:#ff2bd6}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--text);font-family:"Exo 2",system-ui,-apple-system,sans-serif;line-height:1.55}
+a{color:var(--cyan)}
+.hero{position:relative;min-height:62vh;display:flex;align-items:flex-end;background:url(cover.jpg) center/cover}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,7,15,.1) 0%,rgba(5,7,15,.35) 55%,var(--bg) 100%)}
+.hero .in{position:relative;z-index:1;width:100%;max-width:960px;margin:0 auto;padding:24px 16px 32px;display:flex;gap:18px;align-items:center}
+.hero img{width:88px;height:88px;border-radius:22px;box-shadow:0 0 0 1px rgba(79,227,255,.5),0 8px 30px rgba(0,0,0,.6)}
+.eye{font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--orange)}
+h1{font-family:"Russo One",sans-serif;font-weight:400;font-size:clamp(34px,6vw,56px);margin:2px 0 0;line-height:1.05;text-shadow:0 0 24px rgba(79,227,255,.45)}
+.wrap{max-width:960px;margin:0 auto;padding:8px 16px 48px}
+.langs{display:flex;gap:6px;justify-content:flex-end;padding:12px 16px 0;max-width:960px;margin:0 auto}
+.langs button{background:var(--panel);color:var(--dim);border:1px solid var(--line);border-radius:6px;padding:6px 12px;font:600 13px "Exo 2",sans-serif;cursor:pointer}
+.langs button[aria-pressed="true"]{color:var(--cyan);border-color:var(--cyan)}
+.lead{font-size:18px;max-width:62ch}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 8px}
+.btn{display:inline-block;padding:12px 20px;border-radius:8px;font-weight:700;text-decoration:none;border:1px solid var(--cyan);color:var(--cyan)}
+.btn.main{background:var(--cyan);color:#041018}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:26px 0}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px}
+.card b{display:block;font-family:"Russo One",sans-serif;font-weight:400;color:var(--cyan);margin-bottom:4px}
+h2{font-family:"Russo One",sans-serif;font-weight:400;font-size:24px;margin:36px 0 8px}
+details{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px 16px;margin:8px 0}
+summary{cursor:pointer;font-weight:700}
+footer{border-top:1px solid var(--line);color:var(--dim);font-size:14px;padding:20px 16px;text-align:center}
+.soon{display:inline-block;padding:12px 20px;border-radius:8px;font-weight:700;background:var(--cyan);color:#041018}
+.shots{display:flex;gap:12px;overflow-x:auto;padding:4px 0 14px;scroll-snap-type:x mandatory}
+.shots img{width:210px;height:auto;flex:none;border-radius:14px;scroll-snap-align:start;display:block}
+[data-l]{display:none}[data-l].on{display:block}
+</style>
+</head>
+<body>
+<header class="hero"><div class="in"><img src="icon.png" alt=""><div><div class="eye" id="eye">Based on the novel “Lord of Eironis”</div><h1 id="ttl">Kronos Raider</h1></div></div></header>
+<div class="langs"><button data-set="en">EN</button><button data-set="ru">RU</button></div>
+
+<main class="wrap">
+<section data-l="en">
+<p class="lead">Eironis and Kronos are old enemies, and their fragile truce has just collapsed. The fleets of both powers have clashed at Kronos. You are a raider of the Eironis fleet — intercept House Retan’s caravans and rise from a light raider to the flagship Black Flame.</p>
+<div class="btns"><span class="soon" id="soon-en">Coming soon to the App Store</span><a class="btn" href="privacy.html">Privacy Policy</a></div>
+<div class="grid">
+<div class="card"><b>1000 levels</b>Kronos caravans, escorts, interceptors, gunships and mercenaries — more with every level.</div>
+<div class="card"><b>8 ships</b>From a light raider to the flagship Black Flame and the alien Void Absorber with its black hole.</div>
+<div class="card"><b>Epic bosses</b>A boss every 15 levels: House Retan battleships and Kronos Confederation dreadnoughts.</div>
+<div class="card"><b>Epic crates</b>Every 5 levels, after level 25 every 10: defense drones, nano-repair, mines, decoy holograms and legendary relics.</div>
+<div class="card"><b>20 space scenes</b>Kronos and its rings, Eironis and the Crater of Oblivion, two suns and all twelve moons.</div>
+<div class="card"><b>Star atlas and enemy atlas</b>The worlds and ships of the novel, with pictures and descriptions, right in the Hangar.</div>
+<div class="card"><b>15 languages</b>English, Russian, French, German, Spanish, Italian, Portuguese, Polish, Turkish, Indonesian, Vietnamese, Simplified and Traditional Chinese, Korean and Japanese.</div>
+<div class="card"><b>No ads, no tracking</b>Free to play, works offline. Your progress is saved on your device.</div>
+</div>
+<h2>Screenshots</h2>
+<div class="shots" tabindex="0"><img loading="lazy" width="210" height="456" src="s1-en.jpg" alt="Raiding a caravan near Kronos"><img loading="lazy" width="210" height="456" src="s2-en.jpg" alt="Void Absorber opening a black hole"><img loading="lazy" width="210" height="456" src="s3-en.jpg" alt="House Retan dreadnought"><img loading="lazy" width="210" height="456" src="s4-en.jpg" alt="Epic trophy choice"><img loading="lazy" width="210" height="456" src="s5-en.jpg" alt="Battle above Eironis"><img loading="lazy" width="210" height="456" src="s6-en.jpg" alt="Hangar with the Void Absorber"><img loading="lazy" width="210" height="456" src="s7-en.jpg" alt="Story screen"><img loading="lazy" width="210" height="456" src="s8-en.jpg" alt="Star atlas"></div>
+<h2>Support</h2>
+<p>Questions, bugs or ideas? Write to <a href="mailto:tolstykhpetr1989@gmail.com">tolstykhpetr1989@gmail.com</a> — I read every message.</p>
+<details><summary>How do I control the ship?</summary><p>Arcade mode: drag anywhere on the screen, aiming and firing are automatic. Classic mode: left thumb flies the ship, right thumb holds fire. On a keyboard use WASD or the arrow keys.</p></details>
+<details><summary>Where is my progress saved?</summary><p>On your device only. Use “Save” in the pause menu, and “Continue” in the main menu to resume from the start of the level. Deleting the app deletes the save.</p></details>
+<details><summary>How do I change the language?</summary><p>Main menu → language buttons at the bottom. The game starts in your device’s language automatically.</p></details>
+<details><summary>The game is slow on my device</summary><p>Main menu → Graphics → Smooth. It turns off glow effects and lowers the resolution.</p></details>
+</section>
+
+<section data-l="ru">
+<p class="lead">Эйронис и Кронос — давние враги, и шаткое перемирие между ними рухнуло. У Кроноса сошлись флоты обеих армий. Ты — рейдер флота Эйрониса: перехватывай караваны Дома Ретан и пройди путь от лёгкого рейдера до флагмана «Чёрное пламя».</p>
+<div class="btns"><span class="soon" id="soon-ru">Скоро в App Store</span><a class="btn" href="privacy.html#ru">Политика конфиденциальности</a></div>
+<div class="grid">
+<div class="card"><b>1000 уровней</b>Караваны Кроноса, эскорт, перехватчики, канонерки и наёмники — с каждым уровнем больше.</div>
+<div class="card"><b>8 кораблей</b>От лёгкого рейдера до флагмана «Чёрное пламя» и инопланетного Поглотителя пустоты с чёрной дырой.</div>
+<div class="card"><b>Эпичные боссы</b>Каждые 15 уровней: линкоры Дома Ретан и дредноуты Конфедерации Кроноса.</div>
+<div class="card"><b>Эпические ящики</b>Каждые 5 уровней, после 25-го — каждые 10: дроны обороны, наноремонт, мины, голограммы-приманки и легендарные реликвии.</div>
+<div class="card"><b>20 космических сцен</b>Кронос и его кольца, Эйронис и Кратер Забвения, две звезды и все двенадцать лун.</div>
+<div class="card"><b>Звёздный атлас и атлас врагов</b>Миры и корабли книги с картинками и описаниями, прямо в Ангаре.</div>
+<div class="card"><b>15 языков</b>Русский, английский, французский, немецкий, испанский, итальянский, португальский, польский, турецкий, индонезийский, вьетнамский, китайский (упрощённый и традиционный), корейский и японский.</div>
+<div class="card"><b>Без рекламы и слежки</b>Бесплатно, работает без интернета. Прогресс хранится на твоём устройстве.</div>
+</div>
+<h2>Скриншоты</h2>
+<div class="shots" tabindex="0"><img loading="lazy" width="210" height="456" src="s1-ru.jpg" alt="Рейд на караван у Кроноса"><img loading="lazy" width="210" height="456" src="s2-ru.jpg" alt="Поглотитель пустоты открывает чёрную дыру"><img loading="lazy" width="210" height="456" src="s3-ru.jpg" alt="Линкор Дома Ретан"><img loading="lazy" width="210" height="456" src="s4-ru.jpg" alt="Выбор эпического трофея"><img loading="lazy" width="210" height="456" src="s5-ru.jpg" alt="Бой над Эйронисом"><img loading="lazy" width="210" height="456" src="s6-ru.jpg" alt="Ангар с Поглотителем пустоты"><img loading="lazy" width="210" height="456" src="s7-ru.jpg" alt="Экран с историей"><img loading="lazy" width="210" height="456" src="s8-ru.jpg" alt="Звёздный атлас"></div>
+<h2>Поддержка</h2>
+<p>Вопросы, ошибки или идеи? Пиши на <a href="mailto:tolstykhpetr1989@gmail.com">tolstykhpetr1989@gmail.com</a> — я читаю каждое письмо.</p>
+<details><summary>Как управлять кораблём?</summary><p>Аркада: веди пальцем в любом месте экрана, прицел и огонь автоматические. Классика: левый палец ведёт корабль, правый держит огонь. На клавиатуре — WASD или стрелки.</p></details>
+<details><summary>Где хранится прогресс?</summary><p>Только на твоём устройстве. Кнопка «Сохранить» в меню паузы, а «Продолжить» в главном меню вернёт к началу уровня. Если удалить приложение, сохранение тоже удалится.</p></details>
+<details><summary>Как сменить язык?</summary><p>Главное меню → кнопки языков внизу. При первом запуске игра сама выбирает язык устройства.</p></details>
+<details><summary>Игра тормозит</summary><p>Главное меню → Графика → Плавность. Отключится свечение и снизится разрешение.</p></details>
+</section>
+</main>
+<footer>© 2026 Petr Tolstykh · <a href="privacy.html">Privacy Policy</a> · <a href="mailto:tolstykhpetr1989@gmail.com">tolstykhpetr1989@gmail.com</a></footer>
+<script>
+const T={en:['Based on the novel “Lord of Eironis”','Kronos Raider'],ru:['По мотивам романа «Хозяин Эйрониса»','Рейдер Кроноса']};
+function setL(l){document.documentElement.lang=l;document.querySelectorAll('[data-l]').forEach(s=>s.classList.toggle('on',s.dataset.l===l));
+ document.querySelectorAll('[data-set]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.set===l));
+ document.getElementById('eye').textContent=T[l][0];document.getElementById('ttl').textContent=T[l][1];document.title=T[l][1];
+ try{localStorage.setItem('site_lang',l)}catch(e){}}
+document.querySelectorAll('[data-set]').forEach(b=>b.addEventListener('click',()=>setL(b.dataset.set)));
+let l='en';try{l=localStorage.getItem('site_lang')||''}catch(e){}
+if(l!=='en'&&l!=='ru')l=(navigator.language||'en').toLowerCase().startsWith('ru')?'ru':'en';setL(l);
+</script>
+</body>
+</html>
